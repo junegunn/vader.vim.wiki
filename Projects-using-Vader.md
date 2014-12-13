@@ -1,3 +1,5 @@
+Feel free to update the page if you're using Vader in your project.
+
 - [junegunn/vim-emoji](https://github.com/junegunn/vim-emoji)
 - [junegunn/seoul256.vim](https://github.com/junegunn/seoul256.vim)
 - [junegunn/vim-easy-align](https://github.com/junegunn/vim-easy-align)
