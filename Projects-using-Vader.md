@@ -13,3 +13,4 @@ Feel free to update the page if you're using Vader in your project.
 - [mrtazz/simplenote.vim](https://github.com/mrtazz/simplenote.vim)
 - [edkolev/erlang-motions.vim](https://github.com/edkolev/erlang-motions.vim)
 - [bruno-/vim-alt-mappings](https://github.com/bruno-/vim-alt-mappings)
+- [plasticboy/vim-markdown](https://github.com/plasticboy/vim-markdown)
