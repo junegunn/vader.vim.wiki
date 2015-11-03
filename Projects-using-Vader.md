@@ -1,4 +1,4 @@
-Feel free to update the page if you're using Vader in your project.
+Feel free to update the page if you’re using Vader in your project.
 
 - [junegunn/vim-emoji](https://github.com/junegunn/vim-emoji)
 - [junegunn/seoul256.vim](https://github.com/junegunn/seoul256.vim)
@@ -15,3 +15,4 @@ Feel free to update the page if you're using Vader in your project.
 - [bruno-/vim-alt-mappings](https://github.com/bruno-/vim-alt-mappings)
 - [plasticboy/vim-markdown](https://github.com/plasticboy/vim-markdown)
 - [wikimatze/vim-banshee](https://github.com/wikimatze/vim-banshee)
+- [roryokane/detectindent](https://github.com/roryokane/detectindent)
