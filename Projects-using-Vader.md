@@ -17,3 +17,4 @@ Feel free to update the page if you’re using Vader in your project.
 - [wikimatze/vim-banshee](https://github.com/wikimatze/vim-banshee)
 - [roryokane/detectindent](https://github.com/roryokane/detectindent)
 - [jreybert/vimagit](https://github.com/jreybert/vimagit)
+- [lervag/vimtex](https://github.com/lervag/vimtex)
