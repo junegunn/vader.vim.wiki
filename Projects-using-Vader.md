@@ -18,3 +18,4 @@ Feel free to update the page if you’re using Vader in your project.
 - [roryokane/detectindent](https://github.com/roryokane/detectindent)
 - [jreybert/vimagit](https://github.com/jreybert/vimagit)
 - [lervag/vimtex](https://github.com/lervag/vimtex)
+- [w0rp/ale](https://github.com/w0rp/ale)
