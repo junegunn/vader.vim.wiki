@@ -20,3 +20,4 @@ Feel free to update the page if you’re using Vader in your project.
 - [lervag/vimtex](https://github.com/lervag/vimtex)
 - [w0rp/ale](https://github.com/w0rp/ale)
 - [christianrondeau/vim-base64](https://github.com/christianrondeau/vim-base64)
+- [Squareys/vim-cmake](https://github.com/Squareys/vim-cmake)
