@@ -25,3 +25,4 @@ Feel free to update the page if you’re using Vader in your project.
 - [javier-lopez/sprunge.vim](https://github.com/javier-lopez/sprunge.vim)
 - [javier-lopez/checksum.vim](https://github.com/javier-lopez/checksum.vim)
 - [javier-lopez/vlide.vim](https://github.com/javier-lopez/vlide.vim)
+- [jparise/vim-graphql](https://github.com/jparise/vim-graphql)
