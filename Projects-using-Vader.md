@@ -10,6 +10,7 @@ Feel free to update the page if you’re using Vader in your project.
 - [junegunn/limelight.vim](https://github.com/junegunn/limelight.vim)
 - [junegunn/fzf](https://github.com/junegunn/fzf)
 - [justinmk/vim-sneak](https://github.com/justinmk/vim-sneak)
+- [HiPhish/info.vim](https://gitlab.com/HiPhish/info.vim/)
 - [mrtazz/simplenote.vim](https://github.com/mrtazz/simplenote.vim)
 - [edkolev/erlang-motions.vim](https://github.com/edkolev/erlang-motions.vim)
 - [bruno-/vim-alt-mappings](https://github.com/bruno-/vim-alt-mappings)
