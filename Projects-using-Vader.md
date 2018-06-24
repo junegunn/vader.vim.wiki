@@ -29,3 +29,4 @@ Feel free to update the page if you’re using Vader in your project.
 - [jparise/vim-graphql](https://github.com/jparise/vim-graphql)
 - [whonore/Coqtail](https://github.com/whonore/Coqtail)
 - [shumphrey/fugitive-gitlab](https://github.com/shumphrey/fugitive-gitlab.vim)
+- [PsychoLlama/z.vim](https://github.com/PsychoLlama/z.vim)
