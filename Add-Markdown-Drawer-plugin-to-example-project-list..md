@@ -31,3 +31,4 @@ Feel free to update the page if you’re using Vader in your project.
 - [shumphrey/fugitive-gitlab](https://github.com/shumphrey/fugitive-gitlab.vim)
 - [PsychoLlama/z.vim](https://github.com/PsychoLlama/z.vim)
 - [pi314/ime.vim](https://github.com/pi314/ime.vim)
+- [scuilion/markdown-drawer](https://github.com/Scuilion/markdown-drawer)
