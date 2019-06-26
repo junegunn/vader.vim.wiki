@@ -32,3 +32,4 @@ Feel free to update the page if you’re using Vader in your project.
 - [PsychoLlama/z.vim](https://github.com/PsychoLlama/z.vim)
 - [pi314/ime.vim](https://github.com/pi314/ime.vim)
 - [scuilion/markdown-drawer](https://github.com/Scuilion/markdown-drawer)
+- [paulkass/jira-vim](https://github.com/paulkass/jira-vim)
