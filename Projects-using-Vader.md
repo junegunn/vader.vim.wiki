@@ -33,3 +33,4 @@ Feel free to update the page if you’re using Vader in your project.
 - [pi314/ime.vim](https://github.com/pi314/ime.vim)
 - [scuilion/markdown-drawer](https://github.com/Scuilion/markdown-drawer)
 - [paulkass/jira-vim](https://github.com/paulkass/jira-vim)
+- [kkoomen/vim-doge](https://github.com/kkoomen/vim-doge)
