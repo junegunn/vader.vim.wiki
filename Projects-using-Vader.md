@@ -27,6 +27,7 @@ Feel free to update the page if you’re using Vader in your project.
 - [javier-lopez/checksum.vim](https://github.com/javier-lopez/checksum.vim)
 - [javier-lopez/vlide.vim](https://github.com/javier-lopez/vlide.vim)
 - [jparise/vim-graphql](https://github.com/jparise/vim-graphql)
+- [jparise/vim-phabricator](https://github.com/jparise/vim-phabricator)
 - [whonore/Coqtail](https://github.com/whonore/Coqtail)
 - [shumphrey/fugitive-gitlab](https://github.com/shumphrey/fugitive-gitlab.vim)
 - [PsychoLlama/z.vim](https://github.com/PsychoLlama/z.vim)
