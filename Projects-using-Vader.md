@@ -37,3 +37,4 @@ Feel free to update the page if you’re using Vader in your project.
 - [kkoomen/vim-doge](https://github.com/kkoomen/vim-doge)
 - [rodjek/vim-puppet](https://github.com/rodjek/vim-puppet)
 - [vimwiki/vimwiki](https://github.com/vimwiki/vimwiki)
+- [kristijanhusak/vim-js-file-import](https://github.com/kristijanhusak/vim-js-file-import)
