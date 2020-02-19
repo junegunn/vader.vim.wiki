@@ -38,3 +38,6 @@ Feel free to update the page if you’re using Vader in your project.
 - [rodjek/vim-puppet](https://github.com/rodjek/vim-puppet)
 - [vimwiki/vimwiki](https://github.com/vimwiki/vimwiki)
 - [kristijanhusak/vim-js-file-import](https://github.com/kristijanhusak/vim-js-file-import)
+- [echuraev/translate-shell.vim](https://github.com/echuraev/translate-shell.vim)
+- [voldikss/vim-translator](https://github.com/voldikss/vim-translator)
+- [voldikss/vim-floaterm](https://github.com/voldikss/vim-floaterm)
