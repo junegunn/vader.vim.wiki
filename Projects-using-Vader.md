@@ -43,3 +43,4 @@ Feel free to update the page if you’re using Vader in your project.
 - [voldikss/vim-floaterm](https://github.com/voldikss/vim-floaterm)
 - [j-carl/vim-mesonist](https://github.com/j-carl/vim-mesonist)
 - [jupyter-vim/jupyter-vim](https://github.com/jupyter-vim/jupyter-vim)
+- [relastle/vim-nayvy](https://github.com/relastle/vim-nayvy)
