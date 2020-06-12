@@ -45,3 +45,4 @@ Feel free to update the page if you’re using Vader in your project.
 - [jupyter-vim/jupyter-vim](https://github.com/jupyter-vim/jupyter-vim)
 - [relastle/vim-nayvy](https://github.com/relastle/vim-nayvy)
 - [vim-airline/vim-airline-themes](https://github.com/vim-airline/vim-airline-themes)
+- [rdipardo/vim-cpywrite](https://github.com/rdipardo/vim-cpywrite)
