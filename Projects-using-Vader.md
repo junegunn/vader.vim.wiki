@@ -30,7 +30,7 @@ Feel free to update the page if you’re using Vader in your project.
 - [jparise/vim-phabricator](https://github.com/jparise/vim-phabricator)
 - [whonore/Coqtail](https://github.com/whonore/Coqtail)
 - [shumphrey/fugitive-gitlab](https://github.com/shumphrey/fugitive-gitlab.vim)
-- [PsychoLlama/z.vim](https://github.com/PsychoLlama/z.vim)
+- [PsychoLlama/teleport.vim](https://github.com/PsychoLlama/teleport.vim)
 - [pi314/ime.vim](https://github.com/pi314/ime.vim)
 - [scuilion/markdown-drawer](https://github.com/Scuilion/markdown-drawer)
 - [paulkass/jira-vim](https://github.com/paulkass/jira-vim)
