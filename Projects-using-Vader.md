@@ -29,6 +29,8 @@ Feel free to update the page if you’re using Vader in your project.
 - [jparise/vim-graphql](https://github.com/jparise/vim-graphql)
 - [jparise/vim-phabricator](https://github.com/jparise/vim-phabricator)
 - [whonore/Coqtail](https://github.com/whonore/Coqtail)
+- [whonore/vim-sentencer](https://github.com/whonore/vim-sentencer)
+- [whonore/vim-unsource](https://github.com/whonore/vim-unsource)
 - [shumphrey/fugitive-gitlab](https://github.com/shumphrey/fugitive-gitlab.vim)
 - [PsychoLlama/teleport.vim](https://github.com/PsychoLlama/teleport.vim)
 - [pi314/ime.vim](https://github.com/pi314/ime.vim)
