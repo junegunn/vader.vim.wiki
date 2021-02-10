@@ -48,3 +48,4 @@ Feel free to update the page if you’re using Vader in your project.
 - [relastle/vim-nayvy](https://github.com/relastle/vim-nayvy)
 - [vim-airline/vim-airline-themes](https://github.com/vim-airline/vim-airline-themes)
 - [rdipardo/vim-cpywrite](https://github.com/rdipardo/vim-cpywrite)
+- [oasys/vim-textfsm](https://github.com/oasys/vim-textfsm)
