@@ -49,3 +49,5 @@ Feel free to update the page if you’re using Vader in your project.
 - [vim-airline/vim-airline-themes](https://github.com/vim-airline/vim-airline-themes)
 - [rdipardo/vim-cpywrite](https://github.com/rdipardo/vim-cpywrite)
 - [oasys/vim-textfsm](https://github.com/oasys/vim-textfsm)
+- [m-pilia/vim-yggdrasil](https://github.com/m-pilia/vim-yggdrasil)
+- [m-pilia/vim-ccls](https://github.com/m-pilia/vim-ccls)
