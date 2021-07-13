@@ -51,3 +51,4 @@ Feel free to update the page if you’re using Vader in your project.
 - [oasys/vim-textfsm](https://github.com/oasys/vim-textfsm)
 - [m-pilia/vim-yggdrasil](https://github.com/m-pilia/vim-yggdrasil)
 - [m-pilia/vim-ccls](https://github.com/m-pilia/vim-ccls)
+- [ilyachur/cmake4vim](https://github.com/ilyachur/cmake4vim)
