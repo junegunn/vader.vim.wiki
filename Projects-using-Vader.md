@@ -52,3 +52,4 @@ Feel free to update the page if you’re using Vader in your project.
 - [m-pilia/vim-yggdrasil](https://github.com/m-pilia/vim-yggdrasil)
 - [m-pilia/vim-ccls](https://github.com/m-pilia/vim-ccls)
 - [ilyachur/cmake4vim](https://github.com/ilyachur/cmake4vim)
+- [qadzek/vim-md-link](https://github.com/qadzek/vim-md-link)
